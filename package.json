@@ -1,0 +1,18 @@
+{
+  "name": "stock-analyser-node",
+  "version": "1.0.0",
+  "description": "NSE dividend records and ex-dividend predictions",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "bin": {
+    "dividend-predictor": "src/cli.js"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "predict": "node src/cli.js",
+    "test": "node --test"
+  }
+}
